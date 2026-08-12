@@ -1,0 +1,13 @@
+.top-bar {
+  background: #4a0e4e;
+  color: #fff;
+  text-align: center;
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  letter-spacing: 0.2px;
+}
+
+.top-bar .highlight {
+  color: #f5c542;
+  font-weight: 600;
+}

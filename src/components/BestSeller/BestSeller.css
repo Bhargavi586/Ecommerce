@@ -1,0 +1,72 @@
+.best-seller {
+  padding: 80px 8%;
+  background: #fff;
+}
+
+.best-seller h2 {
+  text-align: center;
+  color: #6a1b9a;
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.best-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.best-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.best-card:hover {
+  transform: translateY(-8px);
+}
+
+.best-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.best-card h3 {
+  margin: 20px 0 10px;
+}
+
+.best-card p {
+  color: #6a1b9a;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.best-card button {
+  margin-bottom: 20px;
+  padding: 12px 25px;
+  background: #6a1b9a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.best-card button:hover {
+  background: #8e24aa;
+}
+
+@media (max-width: 992px) {
+  .best-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .best-grid {
+    grid-template-columns: 1fr;
+  }
+}

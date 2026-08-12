@@ -1,0 +1,192 @@
+.orders {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+}
+
+.orders h1 {
+  color: #6a1b9a;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+/* ---------- Success Banner ---------- */
+.success-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: #e9f9ee;
+  border: 1px solid #b7e8c4;
+  color: #1e7d3a;
+  padding: 18px 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.success-banner strong {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 2px;
+}
+
+.success-banner p {
+  margin: 0;
+  font-size: 14px;
+  color: #2e8f4d;
+}
+
+.close-banner {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: none;
+  border: none;
+  color: #1e7d3a;
+  font-size: 16px;
+  cursor: pointer;
+  opacity: 0.6;
+}
+
+.close-banner:hover {
+  opacity: 1;
+}
+
+/* ---------- Orders List ---------- */
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.order-card {
+  border: 1px solid #eee;
+  border-radius: 10px;
+  background: #fff;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.order-card.expanded {
+  border-color: #6a1b9a;
+}
+
+.order-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  cursor: pointer;
+}
+
+.order-main h3 {
+  margin: 0 0 4px;
+  font-size: 17px;
+  color: #222;
+}
+
+.order-date {
+  margin: 0;
+  font-size: 13px;
+  color: #888;
+}
+
+.order-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.status-pill {
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.status-pending {
+  background: #fff4e0;
+  color: #b06e00;
+}
+
+.status-confirmed {
+  background: #e6f7ec;
+  color: #1e7d3a;
+}
+
+.status-shipped {
+  background: #e5edff;
+  color: #2952cc;
+}
+
+.status-delivered {
+  background: #e6f7ec;
+  color: #1e7d3a;
+}
+
+.status-cancelled {
+  background: #fde8e8;
+  color: #c22b2b;
+}
+
+.order-price {
+  font-weight: 700;
+  color: #333;
+  font-size: 16px;
+}
+
+.chevron {
+  transition: transform 0.2s;
+  color: #999;
+}
+
+.chevron.rotated {
+  transform: rotate(180deg);
+}
+
+.order-details {
+  padding: 0 24px 20px;
+  border-top: 1px solid #f2f2f2;
+  padding-top: 16px;
+}
+
+.order-details p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+/* ---------- Empty State ---------- */
+.empty-orders {
+  text-align: center;
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.empty-orders h2 {
+  color: #333;
+  margin: 10px 0 4px;
+}
+
+.empty-orders p {
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.empty-orders button {
+  padding: 12px 28px;
+  background: #6a1b9a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.empty-orders button:hover {
+  background: #8e24aa;
+}

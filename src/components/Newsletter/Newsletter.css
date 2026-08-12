@@ -1,0 +1,76 @@
+.newsletter {
+  background: #4a0e4e;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.newsletter-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.newsletter-content h2 {
+  color: #fff;
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.newsletter-content p {
+  color: #e0c9de;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.newsletter-box {
+  display: flex;
+  gap: 12px;
+  background: #fff;
+  padding: 6px;
+  border-radius: 30px;
+}
+
+.newsletter-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 12px 18px;
+  font-size: 0.95rem;
+  border-radius: 30px;
+}
+
+.newsletter-box button {
+  background: #8b004d;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.newsletter-box button:hover {
+  background: #6a0038;
+}
+
+.newsletter-message {
+  color: #f5c542;
+  margin-top: 16px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+@media (max-width: 500px) {
+  .newsletter-box {
+    flex-direction: column;
+    border-radius: 12px;
+  }
+
+  .newsletter-box input,
+  .newsletter-box button {
+    border-radius: 8px;
+  }
+}

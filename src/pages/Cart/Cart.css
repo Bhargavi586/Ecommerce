@@ -1,0 +1,167 @@
+.cart {
+  width: 90%;
+  margin: 40px auto;
+}
+
+.cart h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.message {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.cart-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.cart-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  text-align: center;
+  padding: 15px;
+}
+
+.cart-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.cart-card h3 {
+  margin: 15px 0;
+}
+
+.cart-card p {
+  margin: 8px 0;
+}
+
+.cart-card button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #c2185b;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.cart-card button:hover {
+  background: #9c1748;
+}
+
+.quantity {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.quantity button {
+  width: 35px;
+  height: 35px;
+  border: none;
+  background: #c2185b;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.quantity span {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.cart-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.grand-total {
+  color: #c2185b;
+}
+
+.clear-btn {
+  padding: 12px 25px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 12px;
+}
+
+.clear-btn:hover {
+  background: darkred;
+}
+
+@media (max-width: 768px) {
+  .cart-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-footer {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .cart-footer > div {
+    display: flex;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .cart-footer > div button {
+    flex: 1;
+  }
+}
+.empty-cart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.empty-cart-icon {
+  color: #d9cfc7;
+  margin-bottom: 24px;
+}
+
+.empty-cart h2 {
+  font-size: 1.6rem;
+  color: #2b1810;
+  margin-bottom: 10px;
+}
+
+.empty-cart p {
+  color: #8a7c6f;
+  font-size: 0.95rem;
+  margin-bottom: 30px;
+}
+
+.continue-btn {
+  padding: 14px 32px;
+  background: #4a0e4e;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.continue-btn:hover {
+  background: #6a1b6e;
+}

@@ -1,0 +1,62 @@
+.just-landed {
+  padding: 60px 30px;
+  text-align: center;
+  background: #fff;
+}
+
+.just-landed h2 {
+  font-size: 32px;
+  color: #6a1b9a;
+  margin-bottom: 10px;
+}
+
+.landed-subtitle {
+  color: #777;
+  margin-bottom: 35px;
+}
+
+.landed-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.landed-card {
+  width: 250px;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.landed-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.landed-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.landed-card h3 {
+  margin: 15px 0 5px;
+  color: #333;
+  font-size: 17px;
+}
+
+.landed-card p {
+  color: #6a1b9a;
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .landed-card {
+    width: 90%;
+  }
+}

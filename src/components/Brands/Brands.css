@@ -1,0 +1,47 @@
+.brands {
+  padding: 80px 8%;
+  background: #faf7fb;
+}
+
+.brands h2 {
+  text-align: center;
+  font-size: 40px;
+  color: #6a1b9a;
+  margin-bottom: 50px;
+}
+
+.brands-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.brand-card {
+  background: white;
+  border-radius: 12px;
+  padding: 35px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #6a1b9a;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.brand-card:hover {
+  background: #6a1b9a;
+  color: white;
+  transform: translateY(-8px);
+}
+
+@media (max-width: 900px) {
+  .brands-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .brands-container {
+    grid-template-columns: 1fr;
+  }
+}
